@@ -27,3 +27,6 @@
 * [Maintaining data in consistent states](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Patterns#maintaining-data-in-consistent-states)
 * [Views/View models (CYA)](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Patterns#viewsview-models-cya)
 ## 5. [Development approach](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Development-approach)
+* [Commits & Pull requests](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Development-approach#commits--pull-requests)
+* [Fixing mistakes](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Development-approach#fixing-mistakes)
+* [Working with the wider team](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Development-approach#working-with-the-wider-team)
