@@ -37,7 +37,7 @@ This will create the following files:
 
 Secondly, you will then have to exit out of SBTs interactive shell and run:
 ```console
-~./migrate.sh
+./migrate.sh
 ```
 
 Compilation will now be successful and all unit tests passing - you will be able to view your page at `localhost:$port/$project-name/$stringPageName`
@@ -75,7 +75,7 @@ This will create the following files:
 
 Secondly, you will then have to exit out of SBTs interactive shell and run:
 ```console
-~./migrate.sh
+./migrate.sh
 ```
 
 Compilation will now be successful and all unit tests passing - you will be able to view your page at `localhost:$port/$project-name/$yesNoPageName`
@@ -109,7 +109,7 @@ This will create the following files:
 
 Secondly, you will then have to exit out of SBTs interactive shell and run:
 ```console
-~./migrate.sh
+./migrate.sh
 ```
 
 Compilation will now be successful and all unit tests passing - you will be able to view your page at `localhost:$port/$project-name/$contentPageName`
@@ -155,7 +155,7 @@ This will create the following files:
 
 Secondly, you will then have to exit out of SBTs interactive shell and run:
 ```console
-~./migrate.sh
+./migrate.sh
 ```
 
 Compilation will now be successful and all unit tests passing - you will be able to view your page at `localhost:$port/$project-name/$multipleQuestionsPageName`
@@ -200,7 +200,7 @@ This will create the following files:
 
 Secondly, you will then have to exit out of SBTs interactive shell and run:
 ```console
-~./migrate.sh
+./migrate.sh
 ```
 
 Compilation will now be successful and all unit tests passing - you will be able to view your page at `localhost:$port/$project-name/$radioButtonPage`
@@ -241,7 +241,7 @@ This will create the following files:
 
 Secondly, you will then have to exit out of SBTs interactive shell and run:
 ```console
-~./migrate.sh
+./migrate.sh
 ```
 
 Compilation will now be successful and all unit tests passing - you will be able to view your page at `localhost:$port/$project-name/$intPageName`
@@ -278,7 +278,7 @@ This will create the following files:
 
 Secondly, you will then have to exit out of SBTs interactive shell and run:
 ```console
-~./migrate.sh
+./migrate.sh
 ```
 
 Compilation will now be successful and all unit tests passing - you will be able to view your page at `localhost:$port/$project-name/$datePageName`
@@ -322,7 +322,7 @@ This will create the following files:
 
 Secondly, you will then have to exit out of SBTs interactive shell and run:
 ```console
-~./migrate.sh
+./migrate.sh
 ```
 
 Compilation will now be successful and all unit tests passing - you will be able to view your page at `localhost:$port/$project-name/$checkboxPageName`
