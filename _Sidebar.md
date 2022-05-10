@@ -30,3 +30,4 @@
 * [Commits & Pull requests](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Development-approach#commits--pull-requests)
 * [Fixing mistakes](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Development-approach#fixing-mistakes)
 * [Working with the wider team](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Development-approach#working-with-the-wider-team)
+## 6. [Troubleshooting](https://github.com/hmrc/hmrc-frontend-scaffold.g8/wiki/Troubleshooting)
