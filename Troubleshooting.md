@@ -23,7 +23,7 @@ java.lang.RuntimeException: SbtAutoBuildPlugin - Error, please fix: Unable to fi
 
 ## Solution
 
-You must add a `repository.yaml` file to the route of the project. For public repositories use [this](https://github.com/hmrc/hmrc-frontend-scaffold.g8/blob/main/repository.yaml) and for private repositories please take an example from another private repository.
+You must add a `repository.yaml` file to the root of the project. For public repositories use [this](https://github.com/hmrc/hmrc-frontend-scaffold.g8/blob/main/repository.yaml) and for private repositories please take an example from another private repository.
 
 # No initial commit
 
